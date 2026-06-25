@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PersonalFinanceManager/PersonalFinanceManager.vcxproj" Id="eac4261e-a0b1-4edd-b3b5-e2e69d41de22" />
+</Solution>
